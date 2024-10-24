@@ -19,8 +19,8 @@ git config --global user.name "Your Name"
 git config --global user.email you@example.com
 ```
 
-## 3. Create a [Personal Access Token (PAT)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)
-- Generate a PAT from your GitHub account.
+## 3. Create a Personal Access Token (PAT)
+- Generate a [PAT](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) from your GitHub account.
 - Save the token securely (you’ll only see it once).
 - When Git prompts for a password, **use the token**.
 

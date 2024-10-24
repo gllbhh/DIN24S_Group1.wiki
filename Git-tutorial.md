@@ -7,6 +7,7 @@ You can use a variety of terminals like `Command Prompt`, `PowerShell`, `Git Bas
 
 ## 1. Install Git
 Download Git for your OS: [Git Download](https://git-scm.com/downloads)
+
 On the terminal window check the installation by running command:
 ```bash
 git --version

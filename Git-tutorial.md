@@ -1,6 +1,7 @@
 # Quick Git Guide
 
 Git is a version control system that is primarily run from the terminal (or command line). This means you’ll enter commands directly into the terminal to perform actions like cloning repositories, committing changes, pushing code, and more. By using Git in the terminal, you have full control over your code versioning and can interact directly with GitHub or other remote repositories efficiently.
+You can use a variety of terminals like `Command Prompt`, `PowerShell`, `Git Bash`, or terminal in VS code
 
 Hey team! Here's a simple guide to get started with Git.
 

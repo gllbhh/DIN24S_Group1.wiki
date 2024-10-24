@@ -36,8 +36,15 @@ git config --global core.editor "code --wait"
 ```
 
 ## 6. Ignoring Files You Don't Want to Push
-There are files you don't want to push to GitHub, like the `node_modules` folder or certain `.json` files. To avoid tracking them, use a `.gitignore` file. This file lists everything Git should ignore.
-You can easily find templates for `.gitignore` online. For example, search for a `.gitignore` template for Node.js and VS Code.
+There are files you don't want to push to GitHub, like the `node_modules` folder or certain `.json` files. To avoid tracking them, use a `.gitignore` file. This file should be placed in the root folder of the repository and lists everything Git should ignore.
+```bash
+# Ignore node_modules globally
+node_modules/
+
+# Ignore log files
+*.log
+
+```
 
 ## 7. Working with a Remote Repository
 now you can create a new repository on GitHub or clone an existing one.

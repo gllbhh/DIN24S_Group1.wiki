@@ -38,7 +38,7 @@ git config --global core.editor "code --wait"
 ## 6. Ignoring Files You Don't Want to Push
 There are files you don't want to push to GitHub, like the `node_modules` folder or certain `.json` files. To avoid tracking them, use a `.gitignore` file. This file should be placed in the root folder of the repository and lists everything Git should ignore.
 ```bash
-# Ignore node_modules
+# Ignore node_modules folder
 node_modules/
 
 # Ignore log files
